@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.mplconfig/
+.fonts/
+*.pptx
+*.pdf
+out/
+art/
+.DS_Store
+Thumbs.db
