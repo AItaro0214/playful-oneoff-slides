@@ -59,6 +59,7 @@ description: >-
 | 核心の体感 | **全幅断ち切りの実計算グラフィック**、または**語群フェード壁 vs 余白の一語** |
 | 問いかけ（全編で1〜2回） | **全面単色フラッド＋極端な空白**（要素を極限まで削る） |
 | 行動提案・優先順位 | **重要度サイズ階段**（`60pt → 42pt → 30pt → 22pt`） |
+| 象徴ポスター・概念の1枚決め | **純コードのポスター表現**（数式曲線文字・斜め組版・文字×図形のクリッピング色反転） |
 
 ### Step 4. 素材生成とシームレス合成
 1. 生成画像を使う3〜5枚は、**テキスト領域（左55%や右54%）を完全無地にする指示**と**文字・ロゴ一切禁止**を明示して生成する。
@@ -84,11 +85,14 @@ description: >-
 
 - [references/concept-and-world.md](./references/concept-and-world.md) — 禁じ手から一点ものの世界観と3色・鏡構造を起こす思考法
 - [references/typographic-play.md](./references/typographic-play.md) — 書体・字間・サイズ階段・語群フェード・メタ解剖など10の遊び技
+- [references/poster-composition.md](./references/poster-composition.md) — 曲線文字組み・斜め組版・文字×オブジェクトの交差色反転（純コードポスター表現）
 - [references/hybrid-art.md](./references/hybrid-art.md) — 生成画像（3〜5枚）とコード描画（matplotlib / PIL / ベクター）の融合ルール
 - [references/anti-ai-writing.md](./references/anti-ai-writing.md) — AI臭を根絶する日本語ライティングと出典ルール
 - [references/visual-qa.md](./references/visual-qa.md) — 自動点検と2周目視検証チェックリスト
 - [scripts/vecglyph.py](./scripts/vecglyph.py) — 多書体ベクター輪郭線化エンジン（FontTools）
+- [scripts/poster_geo.py](./scripts/poster_geo.py) — 曲線パス文字組み・斜め文字・クリッピング交差反転エンジン
 - [scripts/deck_kit.py](./scripts/deck_kit.py) — 3色テーマXML注入・行高固定・輪郭文字・グラフ組み立て部品
 - [scripts/photo_blend.py](./scripts/photo_blend.py) — 生成画像の16:9最適化＋文字領域フェザー馴染ませ
 - [scripts/check_deck.py](./scripts/check_deck.py) — 脱AI文章＆レイアウト崩れ自動チェッカー
 - [examples/nori-waveform-brain.md](./examples/nori-waveform-brain.md) — 実作ケーススタディ（V1→V2→V3の進化記録）
+- [examples/poster_demos.py](./examples/poster_demos.py) — 純コードポスター実装例2選（最速降下曲線サイクロイド＆レコード螺旋・交差反転）

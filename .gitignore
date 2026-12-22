@@ -5,6 +5,7 @@ __pycache__/
 *.pptx
 *.pdf
 out/
+out_posters/
 art/
 .DS_Store
 Thumbs.db
