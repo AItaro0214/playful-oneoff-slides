@@ -16,8 +16,10 @@ Antigravity / Claude Code / Codex などのエージェントスキル仕様（`
 ## ディレクトリ構成
 
 ```text
-skills/playful-oneoff-slides/
-├── SKILL.md                        # メイン手順書（7ステップ・完成後AI脱臭確認付き）
+├── gemini-app/
+│   └── SYSTEM_PROMPT.md            # Geminiアプリ（Gem / カスタム指示）用の単一統合プロンプト版
+└── skills/playful-oneoff-slides/
+    ├── SKILL.md                    # エージェント用メイン手順書（7ステップ・完成後AI脱臭確認付き）
 ├── references/
 │   ├── concept-and-world.md        # 禁じ手→動き→遠い世界→3色＆鏡構造の思考手順
 │   ├── typographic-play.md         # 書体・字間・サイズ階段・メタ解剖など10の遊び技
@@ -48,6 +50,7 @@ pip install python-pptx lxml numpy pillow fonttools matplotlib
 
 - **Antigravity（グローバル）**：`skills/playful-oneoff-slides` を `~/.gemini/config/skills/playful-oneoff-slides` へコピー
 - **ワークスペース単位**：プロジェクトの `.agents/skills/playful-oneoff-slides` へコピー
+- **Geminiアプリ（Gem / カスタム指示）**：[gemini-app/SYSTEM_PROMPT.md](./gemini-app/SYSTEM_PROMPT.md) の中身を丸ごとコピーして、Gemの「カスタム指示」に貼り付けるだけで単体動作します（`.pptx` 生成と Canvas HTML/SVG スライド・ポスターの両対応）。
 
 ## 使い方（例）
 
